@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 // criterias
 const longRouteCriteria = 100;
 const shortRouteCriteria = 30;
